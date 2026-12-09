@@ -9,7 +9,7 @@ import { GAService } from './../shared/services/ga.service';
 })
 export class ResumeComponent implements OnInit {
   
-  driveURL: string = "https://drive.google.com/file/d/1Hwt2SYm-e9g3g6vpo5IlSl51IlZW3xYb/view?usp=sharing"
+  driveURL: string = "https://drive.google.com/file/d/1z-C2forlaFDa99QHGfC7h1beKPlGpIZg/view?usp=sharing"
 
   constructor(
     private router: Router,
