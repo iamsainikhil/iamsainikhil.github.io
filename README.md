@@ -1,25 +1,18 @@
 # iamsainikhil.github.io
-New updated version of my portfolio website built with ❤ using Angular, Google Firebase, Cloud Firestore, and hosted on Github Pages.
 
-## Archive status (v1, frozen)
+My old portfolio site. Built with Angular and Firebase, hosted on GitHub Pages.
 
-This repo is the **frozen Angular v1 portfolio**, kept live at
-<https://iamsainikhil.github.io/> purely as an archive. The current
-portfolio lives in the `iamsainikhil.com` repo (Next.js on Vercel).
+## This repo is frozen
 
-> **Do not rename or delete this repo** — the repo name is the URL.
-> **Do not rebuild casually.** The files served by GitHub Pages are the
-> built artifacts committed at the repo root, and they carry hand-applied
-> archive fixes:
->
-> - `index.html`: `<base href="/">` (was `https://iamsainikhil.com/`, which
->   broke asset loading once the apex domain moved to Vercel) plus
->   `<meta name="robots" content="noindex" />`.
-> - `404.html`: SPA redirect target changed to `/` (same reason).
-> - `main.<hash>.js`: the privacy-policy link changed from the absolute
->   apex URL to the relative `/privacy-policy`.
-> - `package.json`: `build-github` now uses `--base-href "/"`.
->
-> `src/index.html` already used `<base href="/" />`, so any future rebuild
-> must use the plain production build (or `build-github`) — never an
-> absolute apex base-href — and re-check `404.html` afterwards.
+This is v1. It is still live at https://iamsainikhil.github.io/ as an archive. My current site is in the `portfolio` repo (Next.js, on Vercel) at iamsainikhil.com.
+
+A couple of things not to do:
+
+- Don't rename or delete this repo. The name is the URL.
+- Don't rebuild this casually. GitHub Pages serves the built files committed at the repo root, and I patched them by hand when the apex domain moved to Vercel:
+  - `index.html`: base href is `/` now (it used to point at iamsainikhil.com, which broke asset loading) and there is a `noindex` meta tag
+  - `404.html`: redirects to `/` instead of iamsainikhil.com
+  - `main.<hash>.js`: privacy policy link is relative (`/privacy-policy`)
+  - `package.json`: `build-github` uses `--base-href "/"`
+
+`src/index.html` already has `<base href="/" />`, so if I ever rebuild, I should use the normal prod build or `build-github` as set above. Never an absolute apex base href. And check `404.html` still redirects to `/` afterwards.
